@@ -1,0 +1,34 @@
+﻿@page
+@model MascotaFeliz.App.Frontend.Pages.DetallesDuenosModel
+@{
+}
+
+<h1> Detalles del Dueño</h1>
+ <div class= "detalles">
+<div>
+    Id: @Model.dueno.Id
+</div>   
+
+<div>
+    Nombre: @Model.dueno.Nombres
+</div>   
+
+<div>
+    Apellido: @Model.dueno.Apellidos
+</div>
+
+<div>
+    Direccion: @Model.dueno.Direccion
+</div>      
+
+<div>
+    Telefono: @Model.dueno.Telefono
+</div> 
+
+<div>
+    Correo: @Model.dueno.Correo
+</div>    
+
+<a asp-page="./ListaDuenos" class="bt-default">Lista de Dueños </a>
+</div>
+

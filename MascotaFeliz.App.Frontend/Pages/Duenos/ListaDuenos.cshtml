@@ -1,0 +1,45 @@
+﻿@page
+@model MascotaFeliz.App.Frontend.Pages.ListaDuenosModel
+@{
+}
+
+<h1>Listado de Propietario</h1>
+<table class="table">
+
+    <tr>
+        
+        <th>Nombres</th>
+        <th>Apellidos</th>
+        <th>Teléfono</th>
+        <th>Correo</th>
+    </tr>
+
+    @foreach (var dueno in Model.listaDuenos)
+    {
+
+        <tr>
+            
+            <td>@dueno.Nombres</td>
+            <td>@dueno.Apellidos</td>
+            <td>@dueno.Telefono</td>
+            <td>@dueno.Correo</td>
+
+            <td>
+                <a class="btn btn-primary table-btn" asp-page="./DetallesDuenos" asp-route-duenoId="@dueno.Id">
+                    Detalle Dueño
+                </a>
+            </td>
+
+            <td>
+                <a class="btn btn-primary table-btn" asp-page="./EditarDuenos" asp-route-duenoId="@dueno.Id">
+                    Editar Dueño
+                </a>
+            </td>
+
+        </tr>
+
+    }
+
+</table>
+
+<a class = "btn btn-primary table-btn" asp-page="./EditarDuenos" class="btn-default">Adicionar Dueño</a>

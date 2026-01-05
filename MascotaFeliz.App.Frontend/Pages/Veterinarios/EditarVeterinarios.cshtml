@@ -1,0 +1,37 @@
+﻿@page
+@model MascotaFeliz.App.Frontend.Pages.EditarVeterinariosModel
+@{
+    int veterinarioId = Model.veterinario.Id;
+}
+
+<body>
+    <header>
+        <h2>Agregar o editar Veterinarios</h2>
+
+        <form method="post">
+            <div class="eveterinario">
+                <input type="hidden" asp-for="veterinario.Id" />
+                <label asp-for="veterinario.Nombres"></label>
+                <input asp-for="veterinario.Nombres" class="form-control">
+                <label asp-for="veterinario.Apellidos"></label>
+                <input asp-for="veterinario.Apellidos" class="form-control">
+                <label asp-for="veterinario.Direccion"></label>
+                <input asp-for="veterinario.Direccion" class="form-control">
+                <label asp-for="veterinario.Telefono"></label>
+                <input asp-for="veterinario.Telefono" class="form-control">
+                <label asp-for="veterinario.TarjetaProfesional"></label>
+                <input asp-for="veterinario.TarjetaProfesional" class="form-control">
+
+
+                <div class="lveterinarios">
+                    <button type="submit" class="btn btn-primary">Grabar</button>
+
+                </div>
+                <a asp-page="./ListaVeterinarios" class="btn-default">Lista de Veterinarios</a>
+
+            </div>
+            
+        </form>
+
+    </header>
+</body>

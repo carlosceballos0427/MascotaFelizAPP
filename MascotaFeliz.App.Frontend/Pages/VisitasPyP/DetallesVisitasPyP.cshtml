@@ -1,0 +1,36 @@
+﻿@page
+@model MascotaFeliz.App.Frontend.Pages.DetallesVisitasPyPModel
+@{
+}
+<h1>Detalles de la Visita</h1>
+<div class= "detalles">
+
+<div>
+    Id: @Model.visitaPyP.Id
+</div>
+<div>
+    FechaVisita @Model.visitaPyP.FechaVisita
+</div>
+<div>
+    Temperatura @Model.visitaPyP.Temperatura
+</div>
+<div>
+    Peso: @Model.visitaPyP.Peso
+</div>
+<div>
+    FrecuenciaRespiratoria: @Model.visitaPyP.FrecuenciaRespiratoria
+</div>
+<div>
+    FrecuenciaCardiaca: @Model.visitaPyP.FrecuenciaCardiaca
+</div>
+<div>
+    EstadoAnimo: @Model.visitaPyP.EstadoAnimo
+</div>
+<div>
+    IdVeterinario: @Model.visitaPyP.IdVeterinario
+</div>
+<div>
+    Recomendaciones: @Model.visitaPyP.Recomendaciones
+</div>
+<a asp-page="./ListaVisitasPyP" class="btn-default">Lista de la Visita </a>
+

@@ -1,0 +1,24 @@
+## [NET]
+bin/
+obj/
+dotnet_sdk/
+dotnet_sdk_v31/
+*.user
+*.userosscache
+*.sln.docuser
+
+## [Visual Studio]
+.vs/
+[Vv]alue[Cc]heck.xml
+*.suo
+*.user
+*.userosscache
+*.sln.docuser
+
+## [OS]
+.DS_Store
+Thumbs.db
+
+## [Antigravity/Brain]
+.gemini/
+dotnet-install.ps1
