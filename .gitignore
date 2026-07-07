@@ -22,3 +22,7 @@ Thumbs.db
 ## [Antigravity/Brain]
 .gemini/
 dotnet-install.ps1
+
+# Notas locales de Claude Code (contexto privado, no versionar)
+CLAUDE.local.md
+.claude/settings.local.json
